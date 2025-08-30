@@ -1,0 +1,8 @@
+@use '../base/' as *;
+
+body {
+    font-family: Poppins, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(170deg, $smk-100, $smk-50);
+    @include flex-center();
+}

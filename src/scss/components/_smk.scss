@@ -1,0 +1,20 @@
+@use '../base/' as *;
+
+.smk {
+    @include flex-row();
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    width: 500px;
+    height: 100px;
+
+    img {
+        width: 90px;
+        height: 90px;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+        font-weight: 900;
+    }
+}

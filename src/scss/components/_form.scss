@@ -1,0 +1,96 @@
+@use '../base/' as *;
+
+form {
+    @include flex-column();
+    gap: $S2;
+
+    div {
+        @include flex-column();
+        gap: $XS;
+    }
+
+    div h3 {
+        @include flex-column();
+        margin-bottom: $XS;
+        color: $smk-400;
+        
+        font: {
+            size: $XS + $S;
+        }
+    }
+
+    label {
+        color: $smk-300;
+        font-weight: 600;
+    }
+
+    input:not([type="file"]), select, option, textarea {
+        background-color: $smk-50;
+        border-radius: 8px;
+        border: none;
+        resize: none;
+    }
+
+    input[type="text"] {
+        height: 26px;
+        padding-left: 10px;
+        font-family: Poppins, sans-serif;
+        color: $smk-700;
+        font-weight: 500;
+    }
+
+    select {
+        appearance: none;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        
+        // background-image: url("src/Icons/Arrow.svg");
+        // background-repeat: no-repeat;
+        // background-position: right 10px center;
+        // background-size: 1rem;
+
+        height: 26px;
+        padding-left: 10px;
+        font-family: Poppins, sans-serif;
+        color: $smk-700;
+        font-weight: 500;
+    }
+
+    textarea {
+        padding: 10px;
+        font-family: Poppins, sans-serif;
+        font-weight: 500;
+        color: $smk-700;
+    }
+
+    input[type="date"] {
+        appearance: none;
+        height: 26px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-family: Poppins, sans-serif;
+        color: $smk-700;
+        font-weight: 500;
+    }
+
+    input[type="date"]::-webkit-inner-spin-button,
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        display: none;
+        -webkit-appearance: none;
+    }
+
+    input[type="file"] {
+        color: $smk-200;
+    }
+
+    input[type="file"]::file-selector-button {
+        background-color: $smk-400;
+        color: $white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+}

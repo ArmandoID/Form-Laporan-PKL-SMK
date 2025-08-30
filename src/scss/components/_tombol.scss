@@ -1,0 +1,28 @@
+@use '../base/' as *;
+
+.tombol-aksi {
+    @include flex-row();
+    align-items: center;
+    justify-content: center;
+    padding-top: 2rem;
+
+    .submit, .reset {
+        width: 170px;
+        height: 50px;
+        border-radius: 1rem;
+        border: none;
+        font-size: 1.15rem;
+    }
+
+    .submit {
+        background-color: $smk-400;
+        color: $white;
+        font-weight: 600;
+    }
+
+    .reset {
+        background-color: $smk-50;
+        color: $smk-300;
+        font-weight: 600;
+    }
+}

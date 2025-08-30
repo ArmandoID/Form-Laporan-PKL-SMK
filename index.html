@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/main.css">
+    <link rel="icon" href="src/images/Armando_logo_favicon.svg" type="svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <title>Form Laporan PKL</title>
+</head>
+<body>
+    <div class="card">
+    <header>
+        <div class="smk">
+            <img src="src/images/SMK.png" alt="Logo Sekolah SMK Negeri 8 Teknologi, Informasi Dan Komunikasi Kota Jayapura">
+            <h2>SMK Negeri 8 Teknologi, Informasi Dan Komunikasi Kota Jayapura</h2>
+        </div>
+
+        <h1>Form Laporan PKL</h1>
+    </header>
+
+    <main>
+        <form autocorrect="off" enctype="multipart/form-data">
+            <div class="identitas-siswa">
+                <h3>Identitas Siswa</h3>
+
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" name="nama" id="nama" required>
+
+                <label for="nisn">NISN</label>
+                <input type="text" name="nisn" id="nisn" pattern="[0-9]{10}" title="NISN hanya boleh 10 digit angka" required>
+
+                <label for="kelas">Kelas</label>
+                <select name="kelas" id="kelas" required>
+                    <option value="" selected disabled hidden></option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>
+
+                <label for="jurusan">Jurusan</label>
+                <select name="jurusan" id="jurusan" required>
+                    <option value="" selected disabled hidden></option>
+                    <option value="tkj">Teknik Komputer Jaringan</option>
+                    <option value="rpl">Rekayasa Perangkat Lunak</option>
+                    <option value="dkv">Desain Komunikasi Visual</option>
+                    <option value="tki">Teknik Kimia Industri</option>
+                </select>
+            </div>
+
+            <div class="identitas-perusahaan">
+                <h3>Identitas Perusahaan</h3>
+
+                <label for="perusahaan">Nama Perusahaan</label>
+                <input type="text" name="perusahaan" id="perusahaan" required>
+
+                <label for="alamat">Alamat Perusahaan</label>
+                <textarea style="resize: none;" name="alamat" id="alamat" rows="3" required></textarea>
+
+                <label for="pembimbing">Pembimbing Lapangan</label>
+                <input type="text" name="pembimbing" id="pembimbing" required>
+
+                <label for="bidang">Bidang Usaha</label>
+                <input type="text" name="bidang" id="bidang" required>
+            </div>
+
+            <div class="kegiatan-pkl">
+                <h3>Kegiatan PKL</h3>
+
+                <div class="tanggal">
+                    <label for="tanggal-mulai">Tanggal Mulai</label>
+                    <input type="date" name="tanggal-mulai" id="tanggal-mulai" required>
+
+                    <label for="tanggal-selesai">Tanggal Selesai</label>
+                    <input type="date" name="tanggal-selesai" id="tanggal-selesai" required>
+                </div>
+                
+                <label for="posisi">Posisi saat PKL</label>
+                <input type="text" name="posisi" id="posisi" required>
+
+                <label for="deskripsi">Deskripsi Pekerjaan</label>
+                <textarea name="deskripsi" id="deskripsi" rows="3" required></textarea>
+
+                <label for="harian">Kegiatan Harian</label>
+                <textarea name="harian" id="harian" rows="6" required></textarea>
+            </div>
+
+            <div class="attachment">
+                <h3>Attachment</h3>
+
+                <label for="foto">Foto Kegiatan / Bukti PKL (.jpg, .jpeg, .png)</label>
+                <input type="file" name="foto" id="foto" accept=".jpg, .jpeg, .png" required>
+
+                <label for="laporan">Laporan PKL (.pdf, .docx)</label>
+                <input type="file" name="laporan" id="laporan" accept=".pdf, .docx" required>
+            </div>
+
+            <div class="tombol-aksi">
+                <button type="submit" class="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+        </form>
+    </main>
+    </div>
+</body>
+</html>

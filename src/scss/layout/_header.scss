@@ -1,0 +1,11 @@
+@use '../base/' as *;
+
+header {
+    @include flex-column();
+    align-items: center;
+    gap: 1rem;
+
+    h1 {
+        color: $smk-600;
+    }
+}
